@@ -1,6 +1,1 @@
-<<<<<<< HEAD
-первая линия
-=======
-hello
-hello2
->>>>>>> test
+hello_v2
